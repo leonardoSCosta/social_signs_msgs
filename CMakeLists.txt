@@ -19,6 +19,7 @@ rosidl_generate_interfaces(${PROJECT_NAME}
   "msg/SocialPredicate.msg"
   "msg/SocialPredicateArray.msg"
   "msg/SimStatus.msg"
+  "msg/SemanticContext.msg"
   "srv/TriggerSocialSign.srv"
   "action/PlayAudioSign.action"
   DEPENDENCIES std_msgs builtin_interfaces
