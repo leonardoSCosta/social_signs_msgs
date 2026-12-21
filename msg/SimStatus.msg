@@ -1,0 +1,13 @@
+std_msgs/Header header
+
+string active_tree_id
+string active_scenario
+string active_sign_id
+uint8 active_priority
+float32 active_speed_limit_mps
+string perloc_infraction
+string perloc_preference
+bool safety_p0_active
+bool perception_rupture_p1_active
+bool social_rupture_p1_active
+

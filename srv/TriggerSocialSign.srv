@@ -1,0 +1,10 @@
+# Request
+string sign_id
+uint8 priority
+string source_id
+bool stop
+---
+# Response
+bool accepted
+string message
+

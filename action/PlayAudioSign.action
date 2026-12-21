@@ -1,0 +1,14 @@
+# Goal
+AudioSignCommand command
+---
+# Result
+bool success
+bool preempted
+string message
+float32 total_duration_sec
+---
+# Feedback
+uint32 play_count
+float32 elapsed_sec
+bool currently_playing
+
