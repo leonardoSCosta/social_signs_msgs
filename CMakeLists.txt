@@ -22,6 +22,7 @@ rosidl_generate_interfaces(${PROJECT_NAME}
   "msg/SemanticContext.msg"
   "srv/TriggerSocialSign.srv"
   "action/PlayAudioSign.action"
+  "action/PlayLedSign.action"
   DEPENDENCIES std_msgs builtin_interfaces
 )
 

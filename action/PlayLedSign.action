@@ -1,0 +1,14 @@
+# Goal
+LedSignCommand command
+---
+# Result
+bool success
+bool preempted
+string message
+float32 total_duration_sec
+---
+# Feedback
+uint8 active_ecu_sign
+float32 elapsed_sec
+bool currently_active
+
